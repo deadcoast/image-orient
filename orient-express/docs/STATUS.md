@@ -9,8 +9,6 @@ depends_on: [DOC-DEVPLAN, DOC-SPIKES, DOC-WBS]
 traces_to: []
 ---
 
-# Planning status
-
 ## Current state
 
 The project is at **engineering baseline / pre-implementation**. Product intent, requirements, architecture, risk model, technical spikes, work packages, milestones, draft schemas, and traceability structure are defined. WP-001 is implemented pending CI verification and review: the `OrientExpress` solution and project boundaries exist with architecture conformance tests (NFR-MAINT-001), analyzers/formatting/warnings-as-errors, deterministic pinned builds with locked packages, and a CI pipeline that gates documentation, build, style, and tests. No production feature code or measured accuracy claim is represented as complete.
