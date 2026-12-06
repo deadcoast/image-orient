@@ -1,6 +1,6 @@
 ---
 document_id: DOC-INDEX
-title: orient-express Development Specification Index
+title: README
 version: 0.1.0
 status: baseline
 as_of: 2026-07-21
@@ -8,8 +8,6 @@ owner: Architecture
 depends_on: []
 traces_to: [GOAL-001, GOAL-002, GOAL-003, GOAL-004, GOAL-005, GOAL-006, GOAL-007, GOAL-008]
 ---
-
-# orient-express development specification
 
 **Baseline:** 0.1.0  
 **As of:** 2026-07-21  
