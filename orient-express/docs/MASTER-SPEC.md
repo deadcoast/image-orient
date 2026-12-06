@@ -86,7 +86,7 @@ Detailed boundaries are in [system architecture](04-architecture/system-architec
 ## Decision classes
 
 | Decision | Meaning |
-|---|---|
+| --- | --- |
 | `KEEP` | Pixels and metadata already produce the selected upright display. |
 | `NORMALIZE_METADATA` | Display is upright but pixels/metadata should be physically normalized. |
 | `ROTATE_90_CW` | Apply an additional clockwise quarter-turn after metadata semantics are resolved. |
@@ -101,7 +101,7 @@ Detailed boundaries are in [system architecture](04-architecture/system-architec
 These are engineering targets to prove, not claims about an unbuilt product.
 
 | Gate | Proposed threshold |
-|---|---|
+| --- | --- |
 | Accepted selfie decision precision | ≥ 99.5% on governed holdout |
 | False rotation of already-upright accepted files | ≤ 0.1% |
 | Accepted selfie coverage | Should reach ≥ 85% only after precision passes |
