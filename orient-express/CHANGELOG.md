@@ -1,6 +1,6 @@
 ---
 document_id: DOC-CHANGELOG
-title: Development Specification Changelog
+title: CHANGELOG
 version: 0.1.22
 status: baseline
 as_of: 2026-07-24
@@ -8,8 +8,6 @@ owner: Architecture
 depends_on: []
 traces_to: []
 ---
-
-# Changelog
 
 ## 0.1.22 — 2026-07-24
 
