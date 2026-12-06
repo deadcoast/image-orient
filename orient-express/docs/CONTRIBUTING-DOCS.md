@@ -9,8 +9,6 @@ depends_on: [DOC-GOVMODEL, DOC-TRACEGUIDE]
 traces_to: []
 ---
 
-# Contributing to the specification
-
 ## Required change discipline
 
 A change is incomplete when it updates prose but not its traceability. The author must:

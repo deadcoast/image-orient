@@ -9,8 +9,6 @@ depends_on: [DOC-CHARTER, DOC-PRD, DOC-SRS, DOC-ARCH, DOC-ML, DOC-FSSAFE, DOC-DE
 traces_to: [GOAL-001, GOAL-002, GOAL-003, GOAL-004, GOAL-005, GOAL-006, GOAL-007, GOAL-008]
 ---
 
-# Master specification
-
 ## Mission
 
 orient-express will inspect large Windows photo collections, determine the intended **upright display orientation**, and safely normalize files or route ambiguous cases to review. The product is optimized for selfie-heavy libraries but must remain honest about no-face, multi-face, artistic, damaged, unsupported, and low-confidence images.
