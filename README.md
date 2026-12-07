@@ -40,7 +40,7 @@ This repository is the authoritative planning baseline for developing orient-exp
 ## Documentation layers
 
 | Layer | Question answered | Primary artifacts |
-|---|---|---|
+| --- | --- | --- |
 | Product | Why does the product exist and what must users achieve? | Charter, workflows, PRD, scope |
 | Requirements | What behavior and qualities are normative? | SRS, NFRs, acceptance criteria, schemas |
 | Architecture | How is responsibility divided and how do components interact? | Architecture, contracts, pipeline, safety, ML, CLI |
